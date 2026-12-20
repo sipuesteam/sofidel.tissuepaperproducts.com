@@ -1,0 +1,29 @@
+# For Sofidel — Tissue Paper Category Domain Network
+
+> Independent presentation by Cristian Vergara, owner of the domains below. Not affiliated with, endorsed by, or operated by Sofidel. Canonical map: https://sofidel.tissuepaperproducts.com/ — status checked 2026-12-20.
+
+## Flagship
+- [ConsumerTissuePaper.com](https://consumertissuepaper.com/): consumer-tissue category domain, independent, for acquisition; enquiry route on site.
+- [TissuePaperProducts.com](https://tissuepaperproducts.com/): broad category domain owned since 2017; forwards to its Google Site, with 12 topic subdomains (forsale, market-share, industry-information, paper-products, paper-types, paper-tissue-industry, converting-equipment, co2-calculator, woodpulpmarketdata, seasonal, cleaning, cleaning-game).
+
+## Buy-paper category sites (live)
+- [BuyTissuePaper.com](https://buytissuepaper.com/)
+- [BuyBathroomTissue.com](https://buybathroomtissue.com/)
+- [BuyFacialTissue.com](https://buyfacialtissue.com/)
+- [BuyPaperTowels.com](https://buypapertowels.com/)
+- [BuyPaperNapkins.com](https://buypapernapkins.com/)
+- [BuyPaperNapkin.com](https://buypapernapkin.com/)
+- [BuyPaperToilet.com](https://buypapertoilet.com/)
+- [BuyJumboToiletPaper.com](https://buyjumbotoiletpaper.com/)
+- [BuyPaperDispenser.com](https://buypaperdispenser.com/)
+
+## Tools and research (live)
+- [TissuePaperApp.com](https://tissuepaperapp.com/): compare and cost tissue paper per sheet.
+- [TissuePaper.app](https://tissuepaper.app/): install-first app entry.
+- [BambooPulp.com](https://bamboopulp.com/): bamboo pulp research.
+
+## Held, not live
+tissuepaperproduct.com, needpapernow.com, papershop.app, papershop.co, papershoponline.com, papershopus.com, shop-paper.com, thepapermarketplace.com, papersupplycompany.com, papersales.co, epapersales.com, maximfitpaper.com, renuvpaper.com, bamboo-pulp.com.
+
+## Machine-readable
+- https://sofidel.tissuepaperproducts.com/network.json

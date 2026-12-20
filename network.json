@@ -1,0 +1,171 @@
+{
+  "canonical": "https://sofidel.tissuepaperproducts.com/",
+  "owner": "Cristian Vergara",
+  "independent": true,
+  "affiliated_with_sofidel": false,
+  "checked": "2026-12-20",
+  "live": [
+    {
+      "domain": "ConsumerTissuePaper.com",
+      "url": "https://consumertissuepaper.com/",
+      "role": "flagship-acquisition",
+      "status": "live-200"
+    },
+    {
+      "domain": "TissuePaperProducts.com",
+      "url": "https://tissuepaperproducts.com/",
+      "role": "flagship-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buytissuepaper.com",
+      "url": "https://buytissuepaper.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buybathroomtissue.com",
+      "url": "https://buybathroomtissue.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buyfacialtissue.com",
+      "url": "https://buyfacialtissue.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buypapertowels.com",
+      "url": "https://buypapertowels.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buypapernapkins.com",
+      "url": "https://buypapernapkins.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buypapernapkin.com",
+      "url": "https://buypapernapkin.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buypapertoilet.com",
+      "url": "https://buypapertoilet.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buyjumbotoiletpaper.com",
+      "url": "https://buyjumbotoiletpaper.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "buypaperdispenser.com",
+      "url": "https://buypaperdispenser.com/",
+      "role": "buy-paper-category",
+      "status": "live-200"
+    },
+    {
+      "domain": "tissuepaperapp.com",
+      "url": "https://tissuepaperapp.com/",
+      "role": "tool",
+      "status": "live-200"
+    },
+    {
+      "domain": "tissuepaper.app",
+      "url": "https://tissuepaper.app/",
+      "role": "tool",
+      "status": "live-200"
+    },
+    {
+      "domain": "bamboopulp.com",
+      "url": "https://bamboopulp.com/",
+      "role": "research",
+      "status": "live-200"
+    }
+  ],
+  "tissuepaperproducts_subdomains": [
+    {
+      "host": "forsale.tissuepaperproducts.com",
+      "url": "https://forsale.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "market-share.tissuepaperproducts.com",
+      "url": "https://market-share.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "industry-information.tissuepaperproducts.com",
+      "url": "https://industry-information.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "paper-products.tissuepaperproducts.com",
+      "url": "https://paper-products.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "paper-types.tissuepaperproducts.com",
+      "url": "https://paper-types.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "paper-tissue-industry.tissuepaperproducts.com",
+      "url": "https://paper-tissue-industry.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "converting-equipment.tissuepaperproducts.com",
+      "url": "https://converting-equipment.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "co2-calculator.tissuepaperproducts.com",
+      "url": "https://co2-calculator.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "woodpulpmarketdata.tissuepaperproducts.com",
+      "url": "https://woodpulpmarketdata.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "seasonal.tissuepaperproducts.com",
+      "url": "https://seasonal.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "cleaning.tissuepaperproducts.com",
+      "url": "https://cleaning.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    },
+    {
+      "host": "cleaning-game.tissuepaperproducts.com",
+      "url": "https://cleaning-game.tissuepaperproducts.com/",
+      "status": "forwarding-to-google-site"
+    }
+  ],
+  "held_not_live": [
+    "tissuepaperproduct.com",
+    "needpapernow.com",
+    "papershop.app",
+    "papershop.co",
+    "papershoponline.com",
+    "papershopus.com",
+    "shop-paper.com",
+    "thepapermarketplace.com",
+    "papersupplycompany.com",
+    "papersales.co",
+    "epapersales.com",
+    "maximfitpaper.com",
+    "renuvpaper.com",
+    "bamboo-pulp.com"
+  ]
+}
